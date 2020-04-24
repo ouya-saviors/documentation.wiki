@@ -1,0 +1,165 @@
+1.2.1427 2014-12-15 Chickcharney Hotfix 2
+ http://devs-ouya-tv-prod.s3.amazonaws.com/ota/RC-OUYA-1.2.1427-r1_ota.zip
+
+ http://ouyaforum.com/showthread.php?15116-quot-Chickcharney-quot-HOTFIX-2
+
+ https://web.archive.org/web/20150429230158/https://forums.ouya.tv/discussion/4099/1-2-1427-chickcharney-hotfix-2
+
+1.2.1378 2014-11-21 Chickcharney Hotfix
+ http://devs-ouya-tv-prod.s3.amazonaws.com/ota/RC-OUYA-1.2.1378-r1_ota.zip
+
+ http://ouyaforum.com/showthread.php?14913-OUYA-System-Update-1-2-1378-quot-Chickcharney-quot-Hotfix
+
+ https://web.archive.org/web/20150429230253/https://forums.ouya.tv/discussion/4061/1-2-1378-chickcharney-hotfix
+
+1.2.1353 2014-11-06 Chickcharney
+ http://devs-ouya-tv-prod.s3.amazonaws.com/ota/RC-OUYA-1.2.1353-r1_ota.zip
+
+ https://web.archive.org/web/20190528120616/https://www.ouya.tv/otachickcharney/
+
+ https://web.archive.org/web/20150430033233/http://forums.ouya.tv/discussion/4047/firmware-1-2-1353-chickcharney-update
+
+1.2.1187 2014-08-05 Mini-Chupacabra
+ http://devs-ouya-tv-prod.s3.amazonaws.com/ota/RC-OUYA-1.2.1187-r1_ota.zip
+
+ https://web.archive.org/web/20190529124849/https://www.ouya.tv/chupacabra_mini_update/
+
+ https://web.archive.org/web/20150430033233/http://forums.ouya.tv/discussion/3903/firmware-1-2-1187-mini-chupacabra-update-and-developing-developers-announcement
+
+1.2.1084 2014-05-22 Chupacabra Hotfix 2
+ http://devs-ouya-tv-prod.s3.amazonaws.com/ota/RC-OUYA-1.2.1084-r1_ota.zip
+
+ http://ouyaforum.com/showthread.php?11753-Chupacabra-Hotfix-2
+
+ https://web.archive.org/web/20150430033233/http://forums.ouya.tv/discussion/3698/firmware-1-2-1084-chupacabra-hotfix-2
+
+1.2.1018 2014-04-24 Chupacabra Hotfix
+ http://devs-ouya-tv-prod.s3.amazonaws.com/ota/RC-OUYA-1.2.1018-r1_ota.zip
+
+ https://ouyaforum.com/showthread.php?11211-New-Hotfix-out-for-Chupacabra
+
+ https://web.archive.org/web/20150430033233/http://forums.ouya.tv/discussion/3610/firmware-1-2-1018-chupacabra-hotfix-1
+
+1.2.995 2014-04-16 Chupacabra
+ http://devs-ouya-tv-prod.s3.amazonaws.com/ota/RC-OUYA-1.2.995-r1_ota.zip
+
+ https://web.archive.org/web/20190528141654/https://www.ouya.tv/ouya-system-update-chupacabra-apr-15-2014/
+
+ https://web.archive.org/web/20150430033233/http://forums.ouya.tv/discussion/3573/firmware-1-2-995-update-chupacabra
+
+1.2.853 2014-02-04 Jackalope
+ http://devs-ouya-tv-prod.s3.amazonaws.com/ota/RC-OUYA-1.2.853-r1_ota.zip
+
+ https://web.archive.org/web/20150429232158/https://www.ouya.tv/ouya-system-update-jackalope-feb-4-2014/
+
+ https://web.archive.org/web/20150430033233/http://forums.ouya.tv/discussion/3319/firmware-1-2-853-update-jackalope
+
+1.2.771 2013-12-12 Abominable Snowman Hotfix
+ http://devs-ouya-tv-prod.s3.amazonaws.com/ota/RC-OUYA-1.2.771-r1_ota.zip
+
+ https://web.archive.org/web/20131226065332/https://www.ouya.tv/ouya-system-hotfix-for-abominable-snowman-december-5-2013/
+
+ https://web.archive.org/web/20131225191650/https://www.ouya.tv/ouya-system-hotfix-for-abominable-snowman-december-18-2013/
+
+ https://web.archive.org/web/20150430033233/http://forums.ouya.tv/discussion/3083/firmware-1-2-771-abominable-snowman-hotfix-2
+
+1.2.703 2013-11-21 Abominable Snowman
+ http://devs-ouya-tv-prod.s3.amazonaws.com/ota/RC-OUYA-1.2.703-r1_ota.zip
+
+ https://web.archive.org/web/20131206193035/https://www.ouya.tv/ouya-system-update-abominable-snowman-november-21-2013/
+
+ https://web.archive.org/web/20150430033233/http://forums.ouya.tv/discussion/2951/odk-1-0-10-and-firmware-1-2-667-abominable-snowman
+
+1.2.667 2013-11-21 Abominable Snowman early bird
+ http://devs-ouya-tv-prod.s3.amazonaws.com/ota/RC-OUYA-1.2.667-r1_ota.zip
+
+ https://web.archive.org/web/20131206222929/https://www.ouya.tv/important-information-regarding-system-updates/
+
+1.0.561 2013-10-08 Ogopogo
+ http://devs-ouya-tv-prod.s3.amazonaws.com/ota/RC-OUYA-1.0.561-r1_ota.zip
+
+ http://web.archive.org/web/20190528081134/https://www.ouya.tv/ouya-system-update-ogopogo-october-08-2013/
+
+ https://web.archive.org/web/20150430033233/http://forums.ouya.tv/discussion/2781/odk-1-0-9-and-firmware-1-0-561-ogopogo
+
+1.0.519 2013-09-19
+ http://devs-ouya-tv-prod.s3.amazonaws.com/ota/RC-OUYA-1.0.519-r1_ota.zip
+
+ https://web.archive.org/web/20150429232116/https://www.ouya.tv/ouya-system-update-sep-19-2013/
+
+ https://web.archive.org/web/20150430033233/http://forums.ouya.tv/discussion/2691/odk-1-0-8-and-firmware-1-0-519
+
+1.0.439
+ http://devs-ouya-tv-prod.s3.amazonaws.com/ota/RC-OUYA-1.0.439-r1_ota.zip
+
+ https://web.archive.org/web/20150430035451/https://forums.ouya.tv/discussion/2442/odk-1-0-7-and-firmware-1-0-439-minor-update-to-1-0-459
+
+1.0.409
+ http://devs-ouya-tv-prod.s3.amazonaws.com/ota/RC-OUYA-1.0.409-r1_ota.zip
+
+ https://web.archive.org/web/20150430032425/https://forums.ouya.tv/discussion/2354/odk-1-0-7-and-firmware-1-0-409
+
+1.0.393
+ http://devs-ouya-tv-prod.s3.amazonaws.com/ota/RC-OUYA-1.0.393-r1_ota.zip
+
+ https://web.archive.org/web/20150430033159/https://forums.ouya.tv/discussion/2207/odk-1-0-7-and-firmware-1-0-393
+
+1.0.346
+ http://devs-ouya-tv-prod.s3.amazonaws.com/ota/RC-OUYA-1.0.346-r1_ota.zip
+
+ https://web.archive.org/web/20150430010121/https://forums.ouya.tv/discussion/1859/firmware-1-0-346-minor-update-to-1-0-365
+
+1.0.328 2013-06-24
+ http://devs-ouya-tv-prod.s3.amazonaws.com/ota/RC-OUYA-1.0.328-r1_ota.zip
+
+ https://web.archive.org/web/20150430035430/https://forums.ouya.tv/discussion/1679/odk-1-0-6-and-firmware-1-0-328
+
+1.0.309 2013-06-11
+ http://devs-ouya-tv-prod.s3.amazonaws.com/ota/RC-OUYA-1.0.309-r1_ota.zip
+
+ https://web.archive.org/web/20150430035515/https://forums.ouya.tv/discussion/1569/odk-1-0-5-and-firmware-1-0-298-and-minor-update-1-0-309
+
+1.0.298 2013-06-11
+ http://devs-ouya-tv-prod.s3.amazonaws.com/ota/RC-OUYA-1.0.298-r1_ota.zip
+
+ https://web.archive.org/web/20150430035515/https://forums.ouya.tv/discussion/1569/odk-1-0-5-and-firmware-1-0-298-and-minor-update-1-0-309
+
+1.0.264 2013-05-30
+ http://devs-ouya-tv-prod.s3.amazonaws.com/ota/RC-OUYA-1.0.264-r1_ota.zip
+
+ http://ouya-updates.s3.amazonaws.com/firmware/changelog-1.0.264.txt
+
+1.0.248 2013-05-30
+ http://devs-ouya-tv-prod.s3.amazonaws.com/ota/RC-OUYA-1.0.248-r1_ota.zip
+
+ http://ouya-updates.s3.amazonaws.com/firmware/changelog-1.0.248.txt
+
+1.0.193 2013-04-21
+ http://ouya-updates.s3.amazonaws.com/firmware/RC-OUYA-1.0.193-r1_ota.zip
+
+ http://ouya-updates.s3.amazonaws.com/firmware/changelog-1.0.193.txt
+
+1.0.158 2013-04-04
+ http://ouya-updates.s3.amazonaws.com/firmware/RC-OUYA-1.0.158-r1_ota.zip
+
+1.0.138 2013-03-27
+ http://ouya-updates.s3.amazonaws.com/firmware/RC-OUYA-1.0.138-r1_ota.zip
+
+ http://ouya-updates.s3.amazonaws.com/firmware/changelog-1.0.138.txt
+
+1.0.108 2013-03-22
+ http://ouya-updates.s3.amazonaws.com/firmware/RC-OUYA-1.0.108-r1_ota.zip
+
+ http://ouya-updates.s3.amazonaws.com/firmware/changelog-1.0.108.txt
+
+ https://web.archive.org/web/20150429232608/http://forums.ouya.tv/discussion/851/odk-1-0-0-and-firmware-1-0-108
+
+1.0.68 2013-02-18
+ http://ouya-updates.s3.amazonaws.com/firmware/RC-OUYA-1.0.68-r1_ota.zip
+
+ http://ouya-updates.s3.amazonaws.com/firmware/changelog-1.0.68.txt
+
+ https://web.archive.org/web/20150429232608/http://forums.ouya.tv/discussion/668/odk-0-0-6-and-firmware-1-0-68
+
+1.0.18 2013-01-11
+ https://web.archive.org/web/20150430035459/https://forums.ouya.tv/discussion/333/odk-0-0-5-and-firmware-1-0-18
