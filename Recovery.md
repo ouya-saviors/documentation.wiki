@@ -15,4 +15,4 @@ Taken from http://ouyaforum.com/showthread.php?4247-How-to-Put-OUYA-in-Recovery-
 
 https://github.com/ouya/ouya_1_1-kernel/commit/55141bc1c80f082648a18ded8278ea5b2d937354
 
-SysRq = Print screen button
+[SysRq](https://en.wikipedia.org/wiki/System_request) = Print screen button
