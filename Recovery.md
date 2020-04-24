@@ -14,3 +14,5 @@ Taken from http://ouyaforum.com/showthread.php?4247-How-to-Put-OUYA-in-Recovery-
 > This adds the magic key `X` which when pressed with `SysRq` and the `Right Alt` key, will dump the device back into bootloader (fastboot) mode for easy recovering.
 
 https://github.com/ouya/ouya_1_1-kernel/commit/55141bc1c80f082648a18ded8278ea5b2d937354
+
+SysRq = Print screen button
