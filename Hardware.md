@@ -1,0 +1,2 @@
+ARM Cortex-A9
+1 GiB SD-RAM
