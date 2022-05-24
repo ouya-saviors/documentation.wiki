@@ -5,5 +5,5 @@ https://godotengine.org/
 
 
 
-# Controller images
+# Controller button images
 - https://thoseawesomeguys.com/prompts/
