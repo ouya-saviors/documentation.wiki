@@ -12,6 +12,12 @@ Taken from http://ouyaforum.com/showthread.php?4247-How-to-Put-OUYA-in-Recovery-
 
 Also: https://web.archive.org/web/20160407124522/https://forums.ouya.tv/discussion/1380/recovery-mode
 
+The recovery menu contains the following items:
+- reboot system now
+- apply update from ADB
+- wipe data/factory reset
+- wipe cache partition
+
 # Fastboot: X + SysRq + RAlt
 > This adds the magic key `X` which when pressed with `SysRq` and the `Right Alt` key, will dump the device back into bootloader (fastboot) mode for easy recovering.
 
