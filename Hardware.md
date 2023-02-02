@@ -1,5 +1,5 @@
-ARM Cortex-A9
-1 GiB SD-RAM
+- CPU: ARM Cortex-A9
+- 1 GiB SD-RAM
 
 # Power adapter
 - 12 volt
