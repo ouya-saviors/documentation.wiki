@@ -1,6 +1,8 @@
 - CPU: ARM Cortex-A9
 - 1 GiB SD-RAM
 
+Teardown images: https://de.ifixit.com/Teardown/Ouya+Teardown/14224
+
 # Power adapter
 - 12 volt
 - 1.5 ampere
@@ -16,5 +18,5 @@ J3 - 4 pin unpopulated header on the front of the board near the LED
 
 ![uart](https://user-images.githubusercontent.com/59036/216259603-2333354e-1002-452e-8daa-cd47357f7d40.jpg)
 
-UART info + photo by Discord user pgwipeout
+UART pinout photo part by ifixit.
 
