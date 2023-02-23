@@ -2,6 +2,15 @@ Controller revisions
 ====================
 FIXME
 
+
+Hardware
+========
+- Broadcom BCM20730 Bluetooth 3.0 transceiver
+- MA32P03 touchpad controller
+
+Photos at https://de.ifixit.com/Teardown/Ouya+Teardown/14224#s46988
+
+
 Reading controller firmware version
 ===================================
 - Open controller pairing menu
