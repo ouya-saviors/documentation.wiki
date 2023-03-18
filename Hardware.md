@@ -20,6 +20,14 @@
 
 Teardown images: https://de.ifixit.com/Teardown/Ouya+Teardown/14224
 
+## USB
+```
+shell@android:/ # lsusb                                                        
+Bus 001 Device 001: ID 1d6b:0002 Linux Foundation 2.0 root hub
+Bus 002 Device 001: ID 1d6b:0002 Linux Foundation 2.0 root hub
+Bus 001 Device 002: ID 0424:9e00 Microchip Technology LAN9500A/LAN9500Ai
+```
+
 # Fan
 Default fan: SUNON MagLev [HA40101V4](http://www.sunon.com.tw/products/pdf/DCFAN/HA4010_U.pdf) DC brushless fan is rated for 12 volts at 0.8 W.
 
