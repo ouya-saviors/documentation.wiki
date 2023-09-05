@@ -34,3 +34,11 @@ Known firmware versions
 - 0x0102
 - 0x0103
 - 0x0104
+
+0x103
+-----
+Performance/lag on 103 is much worse than on 102. (`source <https://discord.com/channels/581175002532151306/583081473398145037/1148317971303911515>`_)
+
+0x104
+-----
+Some apps don't detect or recognise the analog sticks. (Raiden Legacy, Mame, Muppen64) (`source <https://discord.com/channels/581175002532151306/583081473398145037/1148217585842782240>`_)
