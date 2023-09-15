@@ -2,6 +2,8 @@
 
 Useful for developers. Survives reboots.
 
+Keeps you from re-enabling adb over network everytime the ouya starts.
+
 ```
 su
 mount -orw,remount /system
