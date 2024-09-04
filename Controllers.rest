@@ -44,6 +44,15 @@ Performance/lag on 103 is much worse than on 102. (`source <https://discord.com/
 Some apps don't detect or recognise the analog sticks. (Raiden Legacy, Mame, Muppen64) (`source <https://discord.com/channels/581175002532151306/583081473398145037/1148217585842782240>`_)
 
 
+Dead zone problem
+=================
+Some early controllers had a "dead zone" problem that caused in-game characters to walk instead of running. When removing the face plates, the problem is gone and the controller worked as expected.
+
+A fix for this problem is replacing the sticks with XBox360 controller ones.
+
+XBox360 controller replacement thumbsticks can be bought online, e.g. "zalati Thumb Grips 2 Pack Joystick Cap Thumb Sticks Compatible with Xbox 360 Controller".
+
+
 Other controllers
 =================
 If they only work partially, a key layout file is needed.
