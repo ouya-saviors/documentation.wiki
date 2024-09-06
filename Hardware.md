@@ -56,4 +56,7 @@ UART pinout photo part by ifixit.
 
 
 # Case
-3D print files for the enclosure: https://www.thingiverse.com/thing:66411
+3D print files for the standard enclosure: https://www.thingiverse.com/thing:66411
+
+Custom cases:
+- https://www.thingiverse.com/thing:1888196
