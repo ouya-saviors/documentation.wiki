@@ -54,3 +54,6 @@ J3 - 4 pin unpopulated header on the front of the board near the LED
 
 UART pinout photo part by ifixit.
 
+
+# Case
+3D print files for the enclosure: https://www.thingiverse.com/thing:66411
