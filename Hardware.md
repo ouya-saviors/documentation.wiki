@@ -60,3 +60,4 @@ UART pinout photo part by ifixit.
 
 Custom cases:
 - https://www.thingiverse.com/thing:1888196
+- https://www.thingiverse.com/thing:68087
