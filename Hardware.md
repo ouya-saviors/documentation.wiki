@@ -61,3 +61,10 @@ UART pinout photo part by ifixit.
 Custom cases:
 - https://www.thingiverse.com/thing:1888196
 - https://www.thingiverse.com/thing:68087
+
+# Models
+Model numbers
+
+- OUYA1 - standard silver edition
+- OUYA1-B - bronze version
+- OUYA1P - black (unknown if 8 or 16gb)
