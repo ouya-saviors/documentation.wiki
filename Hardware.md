@@ -63,8 +63,17 @@ Custom cases:
 - https://www.thingiverse.com/thing:68087
 
 # Models
-Model numbers
+Available OUYA models/editions
 
-- OUYA1 - standard silver edition
-- OUYA1-B - bronze version
-- OUYA1P - black (unknown if 8 or 16gb)
+| Color | Capacity | Model number | FCC ID | IC ID |
+| ----- | -------- | ------------ | ------ | ----- |
+| Developer kit | 8 GB | n/a | n/a | n/a |
+| Bronze | 8 GB | OUYA1-B | VUI-OUYA1 | 7582A-OUYA1 |
+| Silver (plain Kickstarter) | 8 GB | OUYA1 | VUI-OUYA1 | 7582A-OUYA1 |
+| Silver (engraved) | 8 GB | OUYA1 | VUI-OUYA1 | 7582A-OUYA1 |
+| Silver (Launch) | 8 GB | OUYA1 | VUI-OUYA1 | 7582A-OUYA1 |
+| Silver (Launch Refresh) | 8 GB | OUYA1 | VUI-OUYA1 | 7582A-OUYA1 |
+| Black | 8 GB | OUYA1P | VUI-OUYA1P | 7582A-OUYA1P |
+| Black (Levar signed) | 8 GB | OUYA1P | VUI-OUYA1P | 7582A-OUYA1P |
+| Black | 16 GB | OUYA1P | VUI-OUYA1P | 7582A-OUYA1P |
+| White | 16 GB | OUYA1-1 | VUI-OUYA1.1 | 7582A-OUYA1.1 |
