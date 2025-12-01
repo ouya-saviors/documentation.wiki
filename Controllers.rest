@@ -10,6 +10,7 @@ Hardware
 
 Photos at https://de.ifixit.com/Teardown/Ouya+Teardown/14224#s46988
 
+3D-Scan: https://bitbuilt.net/forums/threads/ouya-controller.6232/
 
 Reading controller firmware version
 ===================================
