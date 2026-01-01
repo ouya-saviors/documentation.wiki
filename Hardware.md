@@ -42,6 +42,8 @@ Default fan: SUNON MagLev [HA40101V4](http://www.sunon.com.tw/products/pdf/DCFAN
 - barrel connector: `+` plus on the inside, `-` minus on the outside ([center positive polarity](https://en.wikipedia.org/wiki/Polarity_symbols))
 - Size: 5.5mm on the outside, 2.5mm on the inside
 
+It's a common 12 volt external HDD adaptor.
+
 # UART pinout
 J3 - 4 pin unpopulated header on the front of the board near the LED
 
