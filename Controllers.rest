@@ -69,5 +69,5 @@ XBox360 controller replacement thumbsticks can be bought online, e.g. "zalati Th
 
 Other controllers
 =================
-If they only work partially, a key layout file is needed.
+If at third-party controller only works partially, a key layout file is needed.
 See https://github.com/ouya-saviors/documentation/tree/master/keylayout
