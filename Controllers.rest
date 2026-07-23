@@ -12,6 +12,19 @@ Photos at https://de.ifixit.com/Teardown/Ouya+Teardown/14224#s46988
 
 3D-Scan: https://bitbuilt.net/forums/threads/ouya-controller.6232/
 
+
+Input lag problem
+=================
+The OUYA has several problems leading to input lag:
+
+1. WiFi and Bluetooth are one chip and switch back and forth when both are enabled.
+2. The silver OUYA shell is made of metal, blocking WiFi and Bluetooth signals.
+
+Solutions to those issues:
+
+1. Disable WiFi and use a cabled ethernet connection, so that the wifi/bluetooth chip is exclusively for the controllers
+2. Use an OUYA with a plastic shell, or lay it on the side so that the plastic top or bottom look to the controllers.
+
 Reading controller firmware version
 ===================================
 - Open controller pairing menu
